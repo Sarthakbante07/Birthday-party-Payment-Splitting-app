@@ -1,3 +1,6 @@
+## Live Project - 
+https://moneysplitingapp.netlify.app/
+
 # 🎉 Birthday Payment Splitter
 
 A smart and simple **JavaScript-based payment splitter** that helps a group of friends calculate **who owes whom and how much** after a birthday celebration.  
